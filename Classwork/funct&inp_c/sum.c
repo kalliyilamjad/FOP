@@ -16,7 +16,7 @@ int main()
 	printf("Enter a 3 digit no:");
 	scanf("%d",&x);
 	s=sum(x);
-	printf("sum=%d",s)
+	printf("sum=%d\n",s);
 	return 0;
 	
 }
