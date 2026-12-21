@@ -10,13 +10,25 @@ int big(int a)
 	return b;
 	
 }
+int sum(int a)
+{
+	int d1,d2,d3,s;
+	d3=a%10;
+	a=a/10;
+	d2=a%10;
+	d1=a/10;
+	s=d1+d2+d3;
+	return s;
+	
+}
 int main()
 {
-	int x,s;
+	int x,s,b;
 	printf("Enter a 3 digit no:");
 	scanf("%d",&x);
-	s=big(x);
-	printf("biggest=%d\n",s);
+	b=big(x);
+	s=sum(x);
+	printf("biggest=%d\nsum=%d\n",b,s);
 	return 0;
 	
 }
